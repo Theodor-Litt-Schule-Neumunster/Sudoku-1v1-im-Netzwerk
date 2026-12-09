@@ -1,7 +1,8 @@
 # Sudoku 1v1
-Schulprojekt: Zwei Spieler lösen im Browser dasselbe Sudoku gegeneinander,
-im lokalen Netzwerk. Backend mit Python/Flask und WebSockets, Frontend mit
-HTML, CSS und JavaScript.
+Webbasiertes Sudoku für zwei Spieler im lokalen Netzwerk. Ein Spieler erstellt einen
+Raum, der andere tritt mit Name und optionalem Passwort bei. Beide lösen dasselbe
+Rätsel unabhängig voneinander im Browser und sehen live, wie viele Felder der
+Gegner schon korrekt ausgefüllt hat (z. B. „18 von 81 Feldern korrekt").
 
 Status: in Planung 
 
